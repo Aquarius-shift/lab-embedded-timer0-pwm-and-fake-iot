@@ -1,0 +1,10 @@
+{
+  "name": "lab-embedded-timer0-pwm-and-fake-iot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "happy": "node --test tests/happy.test.js",
+    "audit": "node --test tests/audit.test.js",
+    "test": "node --test"
+  }
+}
